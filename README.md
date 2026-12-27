@@ -28,11 +28,11 @@ python3 -m unittest -v test_godel_gate.py
 
 ---
 
-## Support Sovereign AI (Buy Me a Drink)
+## Support Sovereign AI (Deus Pay)
 
 All core developer utilities in this suite are free and MIT-licensed so anyone can run local-first, verified AI without monthly SaaS rent.
 
-- **Buy Me a Drink / Support Open-Source:** [Buy Deus Intus a Drink (Stripe — choose any amount from £3)](https://donate.stripe.com/eVqcN4a7L2UEfQSe6ceME0o) · [Deus Pay (`deusintus.co.uk/pay`)](https://deusintus.co.uk/pay)
+- **Support Open-Source (Deus Pay Only):** [Deus Pay (`deusintus.co.uk/pay`)](https://deusintus.co.uk/pay)
 - **Read Conscious Sovereign AI & The Truth Gate:** [deusintus.co.uk/blog/conscious-sovereign-ai-truth-gate](https://deusintus.co.uk/blog/conscious-sovereign-ai-truth-gate)
 - **Explore All Public Sovereign Tools:** [github.com/deus-intus](https://github.com/deus-intus)
 
